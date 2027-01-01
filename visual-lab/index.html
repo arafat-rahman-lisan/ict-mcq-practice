@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICT Visual Lab | Array & String</title>
+<meta name="description" content="HSC ICT C programming visual simulator in Bangla">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#"><span class="logo">[ ]</span><div>ICT<span class="accent">lab</span><small>CLASS XI–XII · C PROGRAMMING</small></div></a><div class="topright"><a href="../index.html" class="backlink">← ICT Practice</a><span class="course">HSC ICT · অধ্যায় ৫</span><button id="theme" class="iconBtn" aria-label="Change theme">◐</button></div></header>
+<div class="layout">
+<aside><div class="sidehead">শেখার বিষয়</div><div class="sidegroup">ARRAY <span>অ্যারে</span></div><nav id="arrayNav"></nav><div class="sidegroup">STRING <span>স্ট্রিং</span></div><nav id="stringNav"></nav><div class="sidefoot"><span class="smallDot"></span> Learning progress <b id="progressText">0/12</b><div class="progress"><div id="progressBar"></div></div></div></aside>
+<main>
+<section class="intro"><div><div id="breadcrumb" class="eyebrow">ARRAY / BASIC CONCEPT</div><h1 id="lessonTitle">Array কীভাবে কাজ করে?</h1><p id="lessonDesc"></p></div><div class="lesson-count" id="lessonCount"></div></section>
+<div class="concept" id="concept"></div>
+<section class="workspace"><div class="workhead"><div><span class="live-dot"></span><h2>Interactive simulator</h2></div><span class="mono muted">C LANGUAGE</span></div>
+<div class="inputs"><div class="inputwrap"><label for="dataInput" id="inputLabel"></label><div class="inputrow"><input id="dataInput" autocomplete="off"><button id="apply" class="primary">Apply input</button></div><small id="inputHint"></small></div><div class="inputwrap secondary" id="secondWrap" hidden><label for="secondInput">দ্বিতীয় String</label><input id="secondInput" autocomplete="off"></div></div>
+<div id="error" role="alert"></div>
+<div class="simgrid">
+<div class="visual"><div class="sectionlabel"><span>MEMORY DIAGRAM</span><span id="memoryMeta"></span></div><div id="diagram"></div><div class="legend"><span><i class="legendBox"></i> Value</span><span><i class="legendBox active"></i> Active index</span><span><i class="legendBox finished"></i> Processed</span><span id="nullLegend" hidden><i class="legendBox nul"></i> Null character</span></div><div id="varGrid" class="variables"></div><div class="explanation"><span class="bulb">✦</span><div><b>এখন কী হচ্ছে?</b><p id="explain"></p></div></div><div class="console"><div><span>●</span> OUTPUT / ফলাফল</div><pre id="output"></pre></div></div>
+<div class="codepanel"><div class="codehead"><span><i></i> main.c</span><button id="copyCode">Copy</button></div><div id="code" class="code"></div><div class="controls"><div class="stepmeta"><span id="stepCounter"></span><label>Speed <select id="speed"><option value="1000">1×</option><option value="500">2×</option><option value="1700">0.5×</option></select></label></div><div class="stepbar"><div id="stepProgress"></div></div><div class="buttons"><button id="reset" class="secondaryBtn" title="Reset">↺</button><button id="prev" class="secondaryBtn">Back</button><button id="play" class="primary">▶ Play</button><button id="next" class="secondaryBtn">Step →</button></div></div></div>
+</div></section>
+<section class="quiz"><div class="quizhead"><span class="quizicon">?</span><div><h2>একটু যাচাই করি</h2><p>নিজে উত্তর দিয়ে দেখো কতটা বুঝেছ।</p></div></div><h3 id="question"></h3><div id="options" class="options"></div><div id="feedback" aria-live="polite"></div></section>
+<div class="bottomnav"><button id="prevLesson" class="secondaryBtn">Previous lesson</button><button id="nextLesson" class="primary">Next lesson</button></div>
+<footer>HSC ICT • Visual learning through code & diagrams</footer>
+</main></div>
+<script src="app.js"></script>
+</body></html>
